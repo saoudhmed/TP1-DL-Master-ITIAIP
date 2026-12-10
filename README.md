@@ -91,6 +91,7 @@ from perceptron import add_bias, train_perceptron
 ## Captures d'écran
 
 Les captures de l'exécution (environnement, sorties et graphiques de chaque exercice) sont dans le dossier `screenshots/` classées par exercice et commentées dans le compte rendu.
+![Page du dépôt GitHub](screenshots/github_repo.png)
 
 ## Compétences mobilisées
 
