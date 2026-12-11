@@ -10,6 +10,11 @@ Travail pratique du module **Deep Learning et Réseaux de Neurones**, Master ITI
 
 Ce dépôt contient l'implémentation en Python du perceptron de Rosenblatt (classification binaire), d'abord avec des boucles puis de façon vectorisée avec NumPy, ainsi que l'étude de sa règle d'apprentissage, de l'effet du taux d'apprentissage, de l'initialisation et de la normalisation, et de ses limites (problème XOR).
 
+## Documents
+
+- [Compte rendu complet (PDF)](report/Compte_Rendu_TP1.pdf)
+- [Notebook du TP](notebooks/TP1_Perceptron_Rosenblatt.ipynb)
+  
 ## Objectifs
 
 - Implémenter le perceptron : biais `x0 = 1`, potentiel `z = w·x`, activation signe.
